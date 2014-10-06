@@ -150,7 +150,7 @@ try:    # make sure we delete the downloaded ZIP
             'source.properties'])
 
     subprocess.check_call(' '.join(['echo', '-e',
-            '"Archive.Os=MACOSX\nPkg.Revision=21.0.0\nArchive.Arch=ANY"'] +
+            '"Archive.Os=MACOSX\nArchive.Arch=ANY"'] +
             ['>>', 'source.properties']), shell=True)
 
     subprocess.check_call(['git', 'add', 'source.properties'])
